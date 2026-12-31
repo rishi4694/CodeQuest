@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeQuest - Profile</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Code<span>Quest</span></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+    </header>
+
+    <main class="container page-container">
+        <section class="profile-card">
+            <div class="avatar">👨‍💻</div>
+            <p class="eyebrow">YOUR CODING JOURNEY</p>
+            <h1>My Profile</h1>
+            <p class="muted">Welcome, Code Explorer!</p>
+        </section>
+
+        <section class="profile-stats">
+            <div class="stat-card">
+                <span>Total Attempts</span>
+                <strong id="total-attempts">0</strong>
+            </div>
+            <div class="stat-card">
+                <span>Best Score</span>
+                <strong id="best-score">0</strong>
+            </div>
+            <div class="stat-card">
+                <span>Average Score</span>
+                <strong id="average-score">0</strong>
+            </div>
+        </section>
+
+        <section class="table-card">
+            <h2>Recent Activity</h2>
+            <div id="profile-history" class="activity-list"></div>
+            <p id="empty-profile" class="empty-state">
+                You haven't attempted any quizzes yet.
+            </p>
+        </section>
+
+        <div class="center">
+            <a href="index.html" class="btn">Take a Quiz →</a>
+        </div>
+    </main>
+
+    <footer>© 2026 CodeQuest</footer>
+</body>
+</html>

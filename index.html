@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeQuest - Home</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Code<span>Quest</span></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="hero">
+            <div>
+                <p class="eyebrow">LEVEL UP YOUR CODING SKILLS</p>
+                <h1>Think. Code.<br><span>Conquer.</span></h1>
+                <p class="hero-text">
+                    Challenge yourself with programming quizzes.
+                    Test your knowledge, beat the timer and become
+                    a coding champion.
+                </p>
+                <a href="#categories" class="btn">Start Learning →</a>
+            </div>
+            <div class="hero-card">
+                <div class="code-icon">&lt;/&gt;</div>
+                <h2>Ready to code?</h2>
+                <p>Your next challenge is waiting.</p>
+                <div class="hero-stats">
+                    <div><strong>10</strong><small>Questions</small></div>
+                    <div><strong>15s</strong><small>Per question</small></div>
+                    <div><strong>100</strong><small>Max points</small></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="categories" class="section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">PICK YOUR CHALLENGE</p>
+                    <h2>Choose a category</h2>
+                </div>
+                <p>10 questions per quiz · 10 points per correct answer</p>
+            </div>
+
+            <div class="category-grid">
+                <a class="category-card" href="quiz.html?category=cpp">
+                    <div class="category-icon">C++</div>
+                    <h3>C++ Programming</h3>
+                    <p>Explore programming fundamentals and OOP.</p>
+                    <span>Start Quiz →</span>
+                </a>
+
+                <a class="category-card" href="quiz.html?category=python">
+                    <div class="category-icon">Py</div>
+                    <h3>Python</h3>
+                    <p>Test your Python syntax and concepts.</p>
+                    <span>Start Quiz →</span>
+                </a>
+
+                <a class="category-card" href="quiz.html?category=javascript">
+                    <div class="category-icon">JS</div>
+                    <h3>JavaScript</h3>
+                    <p>Challenge your web development skills.</p>
+                    <span>Start Quiz →</span>
+                </a>
+
+                <a class="category-card" href="quiz.html?category=dsa">
+                    <div class="category-icon">DSA</div>
+                    <h3>Data Structures</h3>
+                    <p>Practice arrays, stacks, queues and algorithms.</p>
+                    <span>Start Quiz →</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="bottom-banner">
+            <h2>Every expert was once a beginner.</h2>
+            <p>Keep practicing. Keep improving.</p>
+        </section>
+    </main>
+
+    <footer>© 2026 CodeQuest. Built for curious minds.</footer>
+</body>
+</html>

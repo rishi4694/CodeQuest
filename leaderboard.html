@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeQuest - Leaderboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Code<span>Quest</span></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+    </header>
+
+    <main class="container page-container">
+        <section class="page-heading">
+            <p class="eyebrow">TOP PERFORMERS</p>
+            <h1>Leaderboard 🏆</h1>
+            <p>See your best quiz scores and challenge yourself to improve.</p>
+        </section>
+
+        <section class="table-card">
+            <div class="table-header">
+                <h2>Top Scores</h2>
+                <span class="live-label">YOUR LOCAL RANKINGS</span>
+            </div>
+
+            <div class="table-scroll">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Rank</th>
+                            <th>Category</th>
+                            <th>Score</th>
+                            <th>Accuracy</th>
+                            <th>Date</th>
+                        </tr>
+                    </thead>
+                    <tbody id="leaderboard-body"></tbody>
+                </table>
+            </div>
+
+            <p id="empty-leaderboard" class="empty-state">
+                No scores yet. Complete your first quiz to appear here!
+            </p>
+        </section>
+    </main>
+
+    <footer>© 2026 CodeQuest</footer>
+</body>
+</html>

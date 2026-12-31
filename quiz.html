@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeQuest - Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Code<span>Quest</span></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="leaderboard.html">Leaderboard</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+    </header>
+
+    <main class="quiz-container">
+        <div class="quiz-top">
+            <div>
+                <p class="eyebrow">YOUR CHALLENGE</p>
+                <h1 id="quiz-title">Loading quiz...</h1>
+            </div>
+            <div class="timer-box">
+                <span>TIME LEFT</span>
+                <strong id="timer">15</strong>
+            </div>
+        </div>
+
+        <div class="progress-info">
+            <span id="question-count">Question 1 of 10</span>
+            <span id="score-display">Score: 0</span>
+        </div>
+
+        <div class="progress-track">
+            <div id="progress-bar"></div>
+        </div>
+
+        <section class="question-card">
+            <p class="eyebrow">SELECT THE CORRECT ANSWER</p>
+            <h2 id="question">Question will appear here</h2>
+
+            <div id="options" class="options-grid"></div>
+
+            <div class="quiz-bottom">
+                <p id="feedback">Choose your answer carefully.</p>
+                <button id="next-btn" class="btn" disabled>Next Question →</button>
+            </div>
+        </section>
+
+        <a href="index.html" class="back-link">← Exit Quiz</a>
+    </main>
+
+    <footer>© 2026 CodeQuest</footer>
+</body>
+</html>
